@@ -4,7 +4,7 @@ A fast, static website: plain HTML pages, one stylesheet, two small scripts, and
 It runs on any web host with no database or server software. Upload the contents of this folder as they are.
 
 ## 1. Before going live
-1. **Fill in the contact settings** in `assets/site-config.js`: address, phone numbers, emails, SERVICOM hotlines,
+1. **Fill in the contact settings** in `site-config.js`: address, phone numbers, emails, SERVICOM hotlines,
    FOI officer, Anti-Corruption Unit, Data Protection Officer, ethics committee secretariat and social media links.
    Anything left empty stays hidden; once filled, it appears on every page where it belongs.
    The general `email` also activates the appointment, feedback and Anti-Corruption forms.
@@ -26,14 +26,14 @@ It runs on any web host with no database or server software. Upload the contents
 
 ## 4. Site search
 `search.html` searches every section, department, doctor and news story. Its index is in
-`assets/search-index.js` and is regenerated whenever the site is rebuilt.
+`search-index.js` and is regenerated whenever the site is rebuilt.
 
 ## 5. Updating content
 - Vacancies: `careers.html` (Current vacancies table).
 - Procurement notices: `transparency.html` (Procurement table).
 - Doctors and clinic days: `departments.html`.
 - News: `news.html`.
-After editing, update `assets/search-index.js` if the change should be searchable.
+After editing, update `search-index.js` if the change should be searchable.
 For frequent updates by non-technical staff, this design can be moved into a content management system such as WordPress.
 
 ## 6. Content still to come
